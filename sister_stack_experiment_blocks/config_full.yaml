@@ -1,0 +1,89 @@
+# Полный прогон для финального sister stacking prediction.
+# Использует один проход exp25 на источник: internal OOF + full valid prediction.
+
+paths:
+  project_root: ..
+  train_csv: data/train_dataset.csv
+  valid_csv: data/valid_features.csv
+  out_dir: data/sister_stack
+  cache_dir: data/sister_stack/cache
+  vendor_dir: vendor
+
+station:
+  latitude: 46.8514
+  longitude: 38.7058
+  timezone: UTC
+
+columns:
+  time_col: METEOFORECASTHOUR_OPENM_Datetime
+  target_col: "Выработка. Результирующий расчет"
+  submission_col: "Выработка. Результирующий рассчет"
+  repair_col: "Кол-во_ВЭУ_в_ремонте"
+
+nwp_sources:
+  - competition_openmeteo
+  - gfs_global
+  - icon_global
+  - gem_global
+
+open_meteo:
+  endpoint: https://historical-forecast-api.open-meteo.com/v1/forecast
+  request_by: year
+  timeout_sec: 90
+  retries: 3
+  sleep_sec: 2
+  wind_speed_unit: ms
+  variables:
+    - temperature_80m
+    - temperature_120m
+    - wind_speed_10m
+    - wind_speed_80m
+    - wind_speed_120m
+    - wind_speed_180m
+    - wind_direction_10m
+    - wind_direction_80m
+    - wind_direction_120m
+    - wind_direction_180m
+    - wind_gusts_10m
+    - pressure_msl
+    - rain
+    - showers
+    - snowfall
+    - cloud_cover_low
+
+nan_policy:
+  critical_max_missing_pct: 40.0
+  short_gap_limit_hours: 6
+  drop_source_if_full_nan_core_col: true
+  direction_scale_out: deg1000_raw
+  cloud_scale_out: fraction
+  save_missing_flags: true
+
+base_model:
+  experiment: exp25_peak_correction_phase_v2
+  folds: 5
+  iterations: 1600
+  final_iterations: 430
+  peak_iterations: 800
+  auto_select_iterations: true
+  auto_select_peak_iterations: true
+  auto_iteration_train_frac: 0.80
+  auto_iteration_od_wait: 200
+  auto_iteration_min_iterations: 50
+  learning_rate: 0.03
+  depth: 8
+  random_seed: 42
+  verbose: 200
+  reuse_per_source_cache: true
+  max_train_rows: null
+  max_test_rows: null
+
+stacker:
+  enabled: true
+  model_type: ridge
+  alpha: 1.0
+  positive: true
+  use_extra_features: false
+  add_peak_from_source: competition_openmeteo
+  peak_lambda: 1.0
+  random_seed: 42

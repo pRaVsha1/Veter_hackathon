@@ -1,0 +1,42 @@
+{
+  "name": "exp25_peak_correction_phase_v2",
+  "description": "Exp23-like base model plus conservative peak correction layer for positive underprediction peaks in ramp zone.",
+  "mode": "peak_correction",
+  "baseline_source": "rews_density",
+  "baseline_capacity": "active",
+  "clip_mode": "total",
+  "baseline_calibration": "residual_bins",
+  "direction_deg1000": true,
+  "drop_180_features": true,
+  "phase_v2": true,
+  "phase_lags": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "phase_leads": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "phase_windows": [
+    3,
+    5,
+    7
+  ],
+  "speedcorr_features": false,
+  "speedcorr_iterations": 700,
+  "speedcorr_depth": 6,
+  "speedcorr_lr": 0.03,
+  "speedcorr_oof_folds": 5,
+  "speedcorr_delta_clip": 2.0,
+  "peak_lambda": 0.25,
+  "peak_prob_threshold": 0.65,
+  "peak_error_threshold_mw": 6.0,
+  "peak_iterations": 800,
+  "peak_depth": 6,
+  "alt_model_type": "histgbm",
+  "notes": ""
+}

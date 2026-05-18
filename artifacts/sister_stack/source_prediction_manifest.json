@@ -1,0 +1,414 @@
+﻿[
+  {
+    "source": "competition_openmeteo",
+    "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\competition_openmeteo\\oof.csv",
+    "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\competition_openmeteo\\valid.csv",
+    "cache_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\_per_source_cache\\competition_openmeteo_24df5f610f6e.npz",
+    "reused": false,
+    "diagnostics": {
+      "experiment": {
+        "name": "exp25_peak_correction_phase_v2",
+        "description": "Exp23-like base model plus conservative peak correction layer for positive underprediction peaks in ramp zone.",
+        "mode": "peak_correction",
+        "baseline_source": "rews_density",
+        "baseline_capacity": "active",
+        "clip_mode": "total",
+        "baseline_calibration": "residual_bins",
+        "direction_deg1000": true,
+        "drop_180_features": true,
+        "phase_v2": true,
+        "phase_lags": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_leads": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_windows": [
+          3,
+          5,
+          7
+        ],
+        "speedcorr_features": false,
+        "speedcorr_iterations": 700,
+        "speedcorr_depth": 6,
+        "speedcorr_lr": 0.03,
+        "speedcorr_oof_folds": 5,
+        "speedcorr_delta_clip": 2.0,
+        "peak_lambda": 0.25,
+        "peak_prob_threshold": 0.65,
+        "peak_error_threshold_mw": 6.0,
+        "peak_iterations": 800,
+        "peak_depth": 6,
+        "alt_model_type": "histgbm",
+        "notes": ""
+      },
+      "peak_threshold_mw": 10.343481017204846,
+      "peak_rate": 0.11993586976629463,
+      "oof_base_score_pct": 9.37540171824586,
+      "oof_folds": 5,
+      "base_oof_iterations": 1595,
+      "base_final_iterations": 1595,
+      "peak_classifier_iterations": 108,
+      "peak_regressor_iterations": 50,
+      "auto_iteration_selection": {
+        "enabled": true,
+        "peak_enabled": true,
+        "train_frac": 0.8,
+        "od_wait": 200,
+        "min_iterations": 50,
+        "base": {
+          "model": "base_residual_catboost",
+          "max_iterations": 1600,
+          "selected_iterations": 1595,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 1595
+        },
+        "peak_classifier": {
+          "model": "peak_classifier_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 108,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 108
+        },
+        "peak_regressor": {
+          "model": "peak_size_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 50,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 1
+        }
+      },
+      "train_oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\competition_openmeteo\\exp25_once\\train_predictions_oof.csv",
+      "prediction_mean_mw": 38.99111353333654,
+      "peak_add_mean_mw": 0.015897975713474663,
+      "peak_add_nonzero_count": 684,
+      "submission_rows_match_test": true,
+      "source": "competition_openmeteo",
+      "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\competition_openmeteo\\oof.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\competition_openmeteo\\valid.csv",
+      "source_oof_base_mae_mw": 8.446299407967695,
+      "source_oof_base_nmae_pct": 9.37540171824586
+    }
+  },
+  {
+    "source": "gfs_global",
+    "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gfs_global\\oof.csv",
+    "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gfs_global\\valid.csv",
+    "cache_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\_per_source_cache\\gfs_global_d3f1b932f5bb.npz",
+    "reused": false,
+    "diagnostics": {
+      "experiment": {
+        "name": "exp25_peak_correction_phase_v2",
+        "description": "Exp23-like base model plus conservative peak correction layer for positive underprediction peaks in ramp zone.",
+        "mode": "peak_correction",
+        "baseline_source": "rews_density",
+        "baseline_capacity": "active",
+        "clip_mode": "total",
+        "baseline_calibration": "residual_bins",
+        "direction_deg1000": true,
+        "drop_180_features": true,
+        "phase_v2": true,
+        "phase_lags": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_leads": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_windows": [
+          3,
+          5,
+          7
+        ],
+        "speedcorr_features": false,
+        "speedcorr_iterations": 700,
+        "speedcorr_depth": 6,
+        "speedcorr_lr": 0.03,
+        "speedcorr_oof_folds": 5,
+        "speedcorr_delta_clip": 2.0,
+        "peak_lambda": 0.25,
+        "peak_prob_threshold": 0.65,
+        "peak_error_threshold_mw": 6.0,
+        "peak_iterations": 800,
+        "peak_depth": 6,
+        "alt_model_type": "histgbm",
+        "notes": ""
+      },
+      "peak_threshold_mw": 11.108810630719418,
+      "peak_rate": 0.12070666584448418,
+      "oof_base_score_pct": 9.87632500220365,
+      "oof_folds": 5,
+      "base_oof_iterations": 1450,
+      "base_final_iterations": 1450,
+      "peak_classifier_iterations": 116,
+      "peak_regressor_iterations": 50,
+      "auto_iteration_selection": {
+        "enabled": true,
+        "peak_enabled": true,
+        "train_frac": 0.8,
+        "od_wait": 200,
+        "min_iterations": 50,
+        "base": {
+          "model": "base_residual_catboost",
+          "max_iterations": 1600,
+          "selected_iterations": 1450,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 1450
+        },
+        "peak_classifier": {
+          "model": "peak_classifier_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 116,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 116
+        },
+        "peak_regressor": {
+          "model": "peak_size_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 50,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 1
+        }
+      },
+      "train_oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gfs_global\\exp25_once\\train_predictions_oof.csv",
+      "prediction_mean_mw": 39.32989784375102,
+      "peak_add_mean_mw": 0.00786957929012623,
+      "peak_add_nonzero_count": 607,
+      "submission_rows_match_test": true,
+      "source": "gfs_global",
+      "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gfs_global\\oof.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gfs_global\\valid.csv",
+      "source_oof_base_mae_mw": 8.89758119448527,
+      "source_oof_base_nmae_pct": 9.87632500220365
+    }
+  },
+  {
+    "source": "icon_global",
+    "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\oof.csv",
+    "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\valid.csv",
+    "cache_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\_per_source_cache\\icon_global_53e229fb0352.npz",
+    "reused": false,
+    "diagnostics": {
+      "experiment": {
+        "name": "exp25_peak_correction_phase_v2",
+        "description": "Exp23-like base model plus conservative peak correction layer for positive underprediction peaks in ramp zone.",
+        "mode": "peak_correction",
+        "baseline_source": "rews_density",
+        "baseline_capacity": "active",
+        "clip_mode": "total",
+        "baseline_calibration": "residual_bins",
+        "direction_deg1000": true,
+        "drop_180_features": true,
+        "phase_v2": true,
+        "phase_lags": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_leads": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_windows": [
+          3,
+          5,
+          7
+        ],
+        "speedcorr_features": false,
+        "speedcorr_iterations": 700,
+        "speedcorr_depth": 6,
+        "speedcorr_lr": 0.03,
+        "speedcorr_oof_folds": 5,
+        "speedcorr_delta_clip": 2.0,
+        "peak_lambda": 0.25,
+        "peak_prob_threshold": 0.65,
+        "peak_error_threshold_mw": 6.0,
+        "peak_iterations": 800,
+        "peak_depth": 6,
+        "alt_model_type": "histgbm",
+        "notes": ""
+      },
+      "peak_threshold_mw": 10.317294396848519,
+      "peak_rate": 0.09400628969599803,
+      "oof_base_score_pct": 12.733585992309635,
+      "oof_folds": 5,
+      "base_oof_iterations": 1069,
+      "base_final_iterations": 1069,
+      "peak_classifier_iterations": 256,
+      "peak_regressor_iterations": 50,
+      "auto_iteration_selection": {
+        "enabled": true,
+        "peak_enabled": true,
+        "train_frac": 0.8,
+        "od_wait": 200,
+        "min_iterations": 50,
+        "base": {
+          "model": "base_residual_catboost",
+          "max_iterations": 1600,
+          "selected_iterations": 1069,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 1069
+        },
+        "peak_classifier": {
+          "model": "peak_classifier_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 256,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 256
+        },
+        "peak_regressor": {
+          "model": "peak_size_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 50,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 9
+        }
+      },
+      "train_oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\exp25_once\\train_predictions_oof.csv",
+      "prediction_mean_mw": 39.156924319608834,
+      "peak_add_mean_mw": 0.022746204495261046,
+      "peak_add_nonzero_count": 558,
+      "submission_rows_match_test": true,
+      "source": "icon_global",
+      "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\oof.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\valid.csv",
+      "source_oof_base_mae_mw": 11.47168762047175,
+      "source_oof_base_nmae_pct": 12.733585992309635
+    }
+  },
+  {
+    "source": "gem_global",
+    "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gem_global\\oof.csv",
+    "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gem_global\\valid.csv",
+    "cache_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\_per_source_cache\\gem_global_7e82e6c539e7.npz",
+    "reused": false,
+    "diagnostics": {
+      "experiment": {
+        "name": "exp25_peak_correction_phase_v2",
+        "description": "Exp23-like base model plus conservative peak correction layer for positive underprediction peaks in ramp zone.",
+        "mode": "peak_correction",
+        "baseline_source": "rews_density",
+        "baseline_capacity": "active",
+        "clip_mode": "total",
+        "baseline_calibration": "residual_bins",
+        "direction_deg1000": true,
+        "drop_180_features": true,
+        "phase_v2": true,
+        "phase_lags": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_leads": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "phase_windows": [
+          3,
+          5,
+          7
+        ],
+        "speedcorr_features": false,
+        "speedcorr_iterations": 700,
+        "speedcorr_depth": 6,
+        "speedcorr_lr": 0.03,
+        "speedcorr_oof_folds": 5,
+        "speedcorr_delta_clip": 2.0,
+        "peak_lambda": 0.25,
+        "peak_prob_threshold": 0.65,
+        "peak_error_threshold_mw": 6.0,
+        "peak_iterations": 800,
+        "peak_depth": 6,
+        "alt_model_type": "histgbm",
+        "notes": ""
+      },
+      "peak_threshold_mw": 12.384916960837202,
+      "peak_rate": 0.14321391132761915,
+      "oof_base_score_pct": 12.812660483788942,
+      "oof_folds": 5,
+      "base_oof_iterations": 727,
+      "base_final_iterations": 727,
+      "peak_classifier_iterations": 287,
+      "peak_regressor_iterations": 50,
+      "auto_iteration_selection": {
+        "enabled": true,
+        "peak_enabled": true,
+        "train_frac": 0.8,
+        "od_wait": 200,
+        "min_iterations": 50,
+        "base": {
+          "model": "base_residual_catboost",
+          "max_iterations": 1600,
+          "selected_iterations": 727,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 727
+        },
+        "peak_classifier": {
+          "model": "peak_classifier_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 287,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 287
+        },
+        "peak_regressor": {
+          "model": "peak_size_catboost",
+          "max_iterations": 800,
+          "selected_iterations": 50,
+          "status": "selected",
+          "train_rows": 25947,
+          "eval_rows": 6487,
+          "probe_tree_count": 1
+        }
+      },
+      "train_oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gem_global\\exp25_once\\train_predictions_oof.csv",
+      "prediction_mean_mw": 40.54549085433922,
+      "peak_add_mean_mw": 0.0020682349017173743,
+      "peak_add_nonzero_count": 66,
+      "submission_rows_match_test": true,
+      "source": "gem_global",
+      "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gem_global\\oof.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\gem_global\\valid.csv",
+      "source_oof_base_mae_mw": 11.54292582984546,
+      "source_oof_base_nmae_pct": 12.812660483788942
+    }
+  }
+]

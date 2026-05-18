@@ -1,0 +1,26 @@
+{
+  "model_type": "pc70_dip_veto_histgbm_classifier",
+  "feature_cols": [
+    "source_pred_mean",
+    "source_pred_std",
+    "source_pred_range",
+    "rews_mean",
+    "pc__delta_pred_mean",
+    "pc__delta_v_abs_mean",
+    "pc__gate_ramp_5_12"
+  ],
+  "medians": {
+    "source_pred_mean": 28.01888535110124,
+    "source_pred_std": 5.089565538546011,
+    "source_pred_range": 11.333603953646353,
+    "rews_mean": 6.553618308584862,
+    "pc__delta_pred_mean": 0.0,
+    "pc__delta_v_abs_mean": 0.2667958279241177,
+    "pc__gate_ramp_5_12": 1.0
+  },
+  "alpha": 0.15,
+  "cap_mw": 10.0,
+  "veto_threshold": 0.9,
+  "label_positive_count": 60,
+  "train_rows": 32434
+}

@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+
+# Local/generated data and predictions are intentionally not versioned.
+/input/*.csv
+/data/*.csv
+/advanced_stacker_experiments/train_dataset.csv
+/advanced_stacker_experiments/valid_features.csv
+/reference_submission.csv
+/outputs/
+/nwp_cache/
+
+# Heavy experiment outputs and prepared datasets.
+/artifacts/breakthrough_fixed/
+/artifacts/precurve_245/
+/artifacts/wind_delta/
+/artifacts/sister_stack/prepared/
+/artifacts/sister_stack/base_predictions/_per_source_cache/
+
+# Generated experiment prediction tables.
+**/submission.csv
+**/valid_predictions_full.csv
+**/train_predictions.csv
+**/train_predictions_oof.csv
+**/test_predictions_full.csv
+**/prediction_details*.csv
+**/next_day_predictions_full.csv
+**/test_dataset_with_predictions.csv
+**/pc70_train_features_rebuilt.csv
+**/pc70_valid_features_all_rows.csv

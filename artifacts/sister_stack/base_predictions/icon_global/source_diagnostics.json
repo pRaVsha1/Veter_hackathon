@@ -1,0 +1,96 @@
+﻿{
+  "experiment": {
+    "name": "exp25_peak_correction_phase_v2",
+    "description": "Exp23-like base model plus conservative peak correction layer for positive underprediction peaks in ramp zone.",
+    "mode": "peak_correction",
+    "baseline_source": "rews_density",
+    "baseline_capacity": "active",
+    "clip_mode": "total",
+    "baseline_calibration": "residual_bins",
+    "direction_deg1000": true,
+    "drop_180_features": true,
+    "phase_v2": true,
+    "phase_lags": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "phase_leads": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "phase_windows": [
+      3,
+      5,
+      7
+    ],
+    "speedcorr_features": false,
+    "speedcorr_iterations": 700,
+    "speedcorr_depth": 6,
+    "speedcorr_lr": 0.03,
+    "speedcorr_oof_folds": 5,
+    "speedcorr_delta_clip": 2.0,
+    "peak_lambda": 0.25,
+    "peak_prob_threshold": 0.65,
+    "peak_error_threshold_mw": 6.0,
+    "peak_iterations": 800,
+    "peak_depth": 6,
+    "alt_model_type": "histgbm",
+    "notes": ""
+  },
+  "peak_threshold_mw": 10.317294396848519,
+  "peak_rate": 0.09400628969599803,
+  "oof_base_score_pct": 12.733585992309635,
+  "oof_folds": 5,
+  "base_oof_iterations": 1069,
+  "base_final_iterations": 1069,
+  "peak_classifier_iterations": 256,
+  "peak_regressor_iterations": 50,
+  "auto_iteration_selection": {
+    "enabled": true,
+    "peak_enabled": true,
+    "train_frac": 0.8,
+    "od_wait": 200,
+    "min_iterations": 50,
+    "base": {
+      "model": "base_residual_catboost",
+      "max_iterations": 1600,
+      "selected_iterations": 1069,
+      "status": "selected",
+      "train_rows": 25947,
+      "eval_rows": 6487,
+      "probe_tree_count": 1069
+    },
+    "peak_classifier": {
+      "model": "peak_classifier_catboost",
+      "max_iterations": 800,
+      "selected_iterations": 256,
+      "status": "selected",
+      "train_rows": 25947,
+      "eval_rows": 6487,
+      "probe_tree_count": 256
+    },
+    "peak_regressor": {
+      "model": "peak_size_catboost",
+      "max_iterations": 800,
+      "selected_iterations": 50,
+      "status": "selected",
+      "train_rows": 25947,
+      "eval_rows": 6487,
+      "probe_tree_count": 9
+    }
+  },
+  "train_oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\exp25_once\\train_predictions_oof.csv",
+  "prediction_mean_mw": 39.156924319608834,
+  "peak_add_mean_mw": 0.022746204495261046,
+  "peak_add_nonzero_count": 558,
+  "submission_rows_match_test": true,
+  "source": "icon_global",
+  "oof_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\oof.csv",
+  "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\base_predictions\\icon_global\\valid.csv",
+  "source_oof_base_mae_mw": 11.47168762047175,
+  "source_oof_base_nmae_pct": 12.733585992309635
+}

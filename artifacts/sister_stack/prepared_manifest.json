@@ -1,0 +1,219 @@
+﻿{
+  "prepared_dir": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared",
+  "sources": [
+    {
+      "source": "competition_openmeteo",
+      "is_usable": true,
+      "train_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\competition_openmeteo\\train.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\competition_openmeteo\\valid.csv",
+      "train_shape": [
+        32434,
+        37
+      ],
+      "valid_shape": [
+        2126,
+        36
+      ],
+      "train_quality": {
+        "source": "competition_openmeteo",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 32434,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 0.0,
+          "wind_speed_80m": 0.0,
+          "wind_speed_120m": 0.0,
+          "wind_direction_10m": 0.0,
+          "wind_direction_80m": 0.0,
+          "wind_direction_120m": 0.0,
+          "temperature_80m": 0.0,
+          "temperature_120m": 0.0,
+          "pressure_msl": 0.0,
+          "wind_gusts_10m": 0.0
+        }
+      },
+      "valid_quality": {
+        "source": "competition_openmeteo",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 2126,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 0.0,
+          "wind_speed_80m": 0.0,
+          "wind_speed_120m": 0.0,
+          "wind_direction_10m": 0.0,
+          "wind_direction_80m": 0.0,
+          "wind_direction_120m": 0.0,
+          "temperature_80m": 0.0,
+          "temperature_120m": 0.0,
+          "pressure_msl": 0.0,
+          "wind_gusts_10m": 0.0
+        }
+      }
+    },
+    {
+      "source": "gfs_global",
+      "is_usable": true,
+      "train_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\gfs_global\\train.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\gfs_global\\valid.csv",
+      "train_shape": [
+        32434,
+        37
+      ],
+      "valid_shape": [
+        2126,
+        36
+      ],
+      "train_quality": {
+        "source": "gfs_global",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 32434,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 0.0,
+          "wind_speed_80m": 0.0,
+          "wind_speed_120m": 0.0,
+          "wind_direction_10m": 0.0,
+          "wind_direction_80m": 0.0,
+          "wind_direction_120m": 0.0,
+          "temperature_80m": 0.0,
+          "temperature_120m": 0.0,
+          "pressure_msl": 0.0,
+          "wind_gusts_10m": 0.0
+        }
+      },
+      "valid_quality": {
+        "source": "gfs_global",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 2126,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 0.0,
+          "wind_speed_80m": 0.0,
+          "wind_speed_120m": 0.0,
+          "wind_direction_10m": 0.0,
+          "wind_direction_80m": 0.0,
+          "wind_direction_120m": 0.0,
+          "temperature_80m": 0.0,
+          "temperature_120m": 0.0,
+          "pressure_msl": 0.0,
+          "wind_gusts_10m": 0.0
+        }
+      }
+    },
+    {
+      "source": "icon_global",
+      "is_usable": true,
+      "train_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\icon_global\\train.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\icon_global\\valid.csv",
+      "train_shape": [
+        32434,
+        37
+      ],
+      "valid_shape": [
+        2126,
+        36
+      ],
+      "train_quality": {
+        "source": "icon_global",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 32434,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 21.067398,
+          "wind_speed_80m": 21.067398,
+          "wind_speed_120m": 21.067398,
+          "wind_direction_10m": 21.067398,
+          "wind_direction_80m": 21.067398,
+          "wind_direction_120m": 21.067398,
+          "temperature_80m": 21.067398,
+          "temperature_120m": 21.067398,
+          "pressure_msl": 21.067398,
+          "wind_gusts_10m": 21.067398
+        }
+      },
+      "valid_quality": {
+        "source": "icon_global",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 2126,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 0.0,
+          "wind_speed_80m": 0.0,
+          "wind_speed_120m": 0.0,
+          "wind_direction_10m": 0.0,
+          "wind_direction_80m": 0.0,
+          "wind_direction_120m": 0.0,
+          "temperature_80m": 0.0,
+          "temperature_120m": 0.0,
+          "pressure_msl": 0.0,
+          "wind_gusts_10m": 0.0
+        }
+      }
+    },
+    {
+      "source": "gem_global",
+      "is_usable": true,
+      "train_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\gem_global\\train.csv",
+      "valid_path": "PACKAGE_ROOT\\sister_stack_stacker_experiment_blocks\\data\\sister_stack\\prepared\\gem_global\\valid.csv",
+      "train_shape": [
+        32434,
+        37
+      ],
+      "valid_shape": [
+        2126,
+        36
+      ],
+      "train_quality": {
+        "source": "gem_global",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 32434,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 22.571992,
+          "wind_speed_80m": 22.571992,
+          "wind_speed_120m": 22.571992,
+          "wind_direction_10m": 22.581242,
+          "wind_direction_80m": 22.581242,
+          "wind_direction_120m": 22.581242,
+          "temperature_80m": 22.571992,
+          "temperature_120m": 22.571992,
+          "pressure_msl": 22.571992,
+          "wind_gusts_10m": 22.571992
+        }
+      },
+      "valid_quality": {
+        "source": "gem_global",
+        "is_usable": true,
+        "reason": "ok",
+        "rows": 2126,
+        "failed_columns": [],
+        "missing_pct_by_core_col": {
+          "wind_speed_10m": 0.0,
+          "wind_speed_80m": 0.0,
+          "wind_speed_120m": 0.0,
+          "wind_direction_10m": 0.0,
+          "wind_direction_80m": 0.0,
+          "wind_direction_120m": 0.0,
+          "temperature_80m": 0.0,
+          "temperature_120m": 0.0,
+          "pressure_msl": 0.0,
+          "wind_gusts_10m": 0.0
+        }
+      }
+    }
+  ],
+  "usable_sources": [
+    "competition_openmeteo",
+    "gfs_global",
+    "icon_global",
+    "gem_global"
+  ]
+}
